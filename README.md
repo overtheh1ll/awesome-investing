@@ -183,6 +183,7 @@
 -   [py-folio](https://quantopian.github.io/pyfolio/)
 -   [ta-lib](http://ta-lib.org/)
 -   [Investing.com Financial tools](https://in.investing.com/tools/)
+-   [Snowball Dividends](https://www.snowballdividends.com/) - Free dividend calculators, live payment-history charts for 80+ income funds, and a new-ETF launch tracker
 -   [YNAB](https://www.youneedabudget.com/)
 -   [Ghostfolio](https://github.com/ghostfolio/ghostfolio) - Open Source Wealth Management Software
 -   [FXMacroData](https://fxmacrodata.com/) - Macroeconomic and FX data API with central bank announcements, rates, inflation, employment, GDP, and release calendars for 18 currencies
